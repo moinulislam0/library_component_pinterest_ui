@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:library_component_audio1/audio_component/greeting/models/greeting_theme.dart';
 
 class BookListItemTheme {
   final TextStyle titleStyle;

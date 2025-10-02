@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:library_component_audio1/audio_component/currently_playing_card/models/currently_playing_card_config.dart';
-import 'package:library_component_audio1/audio_component/currently_playing_card/models/currently_playing_card_theme.dart';
+import 'package:library_component_audio1/audio_component/currently_playing_card/src/models/currently_playing_card_config.dart';
+import 'package:library_component_audio1/audio_component/currently_playing_card/src/models/currently_playing_card_theme.dart';
 
 class CurrentlyPlayingCardWidget extends StatelessWidget {
   final CurrentlyPlayingCardConfig config;

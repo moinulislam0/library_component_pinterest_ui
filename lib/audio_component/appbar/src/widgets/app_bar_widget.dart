@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart' hide AppBarTheme;
-import 'package:library_component_audio1/audio_component/appbar/model/app_bar_config.dart';
-import 'package:library_component_audio1/audio_component/appbar/model/app_bar_theme.dart';
-
+import 'package:library_component_audio1/audio_component/appbar/src/models/app_bar_config.dart';
+import 'package:library_component_audio1/audio_component/appbar/src/models/app_bar_theme.dart';
 
 class AppBarWidget extends StatelessWidget {
   final AppBarConfig config;

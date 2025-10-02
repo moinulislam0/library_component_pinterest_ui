@@ -1,6 +1,3 @@
-
-export 'package:library_component_audio1/audio_component/currently_playing_card/models/currently_playing_card_config.dart';
-
-export 'package:library_component_audio1/audio_component/currently_playing_card/models/currently_playing_card_theme.dart';
-export 'package:library_component_audio1/audio_component/currently_playing_card/widgets/currently_playing_card_widget.dart';
-
+export 'package:library_component_audio1/audio_component/currently_playing_card/src/models/currently_playing_card_config.dart';
+export 'package:library_component_audio1/audio_component/currently_playing_card/src/models/currently_playing_card_theme.dart';
+export 'package:library_component_audio1/audio_component/currently_playing_card/src/widgets/currently_playing_card_widget.dart';

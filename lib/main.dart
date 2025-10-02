@@ -1,9 +1,8 @@
-
 import 'package:flutter/material.dart';
 import 'package:library_component_audio1/audio_screen.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -19,14 +18,13 @@ class MyApp extends StatelessWidget {
         primaryColor: Colors.blue,
 
         // Accent/Secondary Color
-        colorScheme: ColorScheme.fromSwatch(
-          accentColor: Colors.orange,
-        ).copyWith(
-          secondary: Colors.orange,
-          error: Colors.red,
-          surface: Colors.grey[100]!,
-          background: Colors.white,
-        ),
+        colorScheme: ColorScheme.fromSwatch(accentColor: Colors.orange)
+            .copyWith(
+              secondary: Colors.orange,
+              error: Colors.red,
+              surface: Colors.grey[100]!,
+              background: Colors.white,
+            ),
 
         // AppBar Theme
         appBarTheme: const AppBarTheme(
@@ -62,15 +60,17 @@ class HomePage extends StatelessWidget {
         child: Center(
           child: Column(
             children: [
-              SizedBox(height: 70),
+              const SizedBox(height: 70),
               ElevatedButton(
                 onPressed: () {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => AudiobookHomeScreen()),
+                    MaterialPageRoute(
+                      builder: (context) => const AudiobookHomeScreen(),
+                    ),
                   );
                 },
-                child: Text("Setting page"),
+                child: const Text("Audio Screen"),
               ),
             ],
           ),

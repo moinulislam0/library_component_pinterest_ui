@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:library_component_audio1/audio_component/bottom_nav_bar/models/bottom_bar_config.dart';
-import 'package:library_component_audio1/audio_component/bottom_nav_bar/models/bottom_bar_theme.dart';
+import 'package:library_component_audio1/audio_component/bottom_nav_bar/src/models/bottom_bar_config.dart';
+import 'package:library_component_audio1/audio_component/bottom_nav_bar/src/models/bottom_bar_theme.dart';
 
 class BottomNavBarWidget extends StatelessWidget {
   final BottomNavBarConfig config;
