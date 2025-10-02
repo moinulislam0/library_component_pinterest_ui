@@ -11,16 +11,19 @@ class GreetingTheme {
       fontSize: 20,
       fontWeight: FontWeight.w400,
       color: AppColors.secondaryText,
+      fontFamily: 'poppins',
     ),
     this.userNameStyle = const TextStyle(
       fontSize: 20,
       fontWeight: FontWeight.w600,
       color: AppColors.secondaryText,
+      fontFamily: 'poppins',
     ),
     this.promptStyle = const TextStyle(
       fontSize: 20,
       fontWeight: FontWeight.w400,
       color: AppColors.primaryText,
+      fontFamily: 'poppins',
     ),
     this.spacing = 4.0,
   });

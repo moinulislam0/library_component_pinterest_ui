@@ -25,7 +25,7 @@ class AppBarWidget extends StatelessWidget {
             borderRadius: theme.logoBorderRadius,
             image: DecorationImage(
               image: AssetImage(config.logoAssetPath),
-              fit: BoxFit.cover,
+              fit: BoxFit.contain,
             ),
           ),
         ),

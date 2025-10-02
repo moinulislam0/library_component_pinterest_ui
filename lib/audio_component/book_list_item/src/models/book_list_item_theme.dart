@@ -1,37 +1,34 @@
+// file: book_list_item_theme.dart
+
 import 'package:flutter/material.dart';
+// আপনার AppColors ফাইল import করুন, যেমন: import 'package:your_app/theme/app_colors.dart';
 
 class BookListItemTheme {
+  final double imageSize;
+  final BorderRadius imageBorderRadius;
   final TextStyle titleStyle;
   final TextStyle authorStyle;
   final Color iconColor;
   final Color progressTrackColor;
   final Color progressValueColor;
-  final double imageSize;
-  final BorderRadius imageBorderRadius;
 
   const BookListItemTheme({
+    this.imageSize = 70.0,
+    this.imageBorderRadius = const BorderRadius.all(Radius.circular(12)),
     this.titleStyle = const TextStyle(
       fontSize: 18,
-      fontWeight: FontWeight.w700,
-      color: AppColors.primaryText,
+      fontWeight: FontWeight.w600,
+      color: Colors.black, // আপনার AppColors.primaryText ব্যবহার করতে পারেন
       fontFamily: 'serif',
     ),
     this.authorStyle = const TextStyle(
-      fontSize: 13,
-      color: Color.fromARGB(255, 145, 143, 143),
+      fontSize: 14,
+      fontWeight: FontWeight.w400,
+      color: Colors.grey, // আপনার AppColors.secondaryText ব্যবহার করতে পারেন
+      fontFamily: 'poppins',
     ),
-    this.iconColor = AppColors.iconColor,
-    this.progressTrackColor = AppColors.progressTrack,
-    this.progressValueColor = AppColors.eventBlue,
-    this.imageSize = 70.0,
-    this.imageBorderRadius = const BorderRadius.all(Radius.circular(10.0)),
+    this.iconColor = Colors.grey, // আপনার AppColors.iconColor ব্যবহার করতে পারেন
+    this.progressTrackColor = Colors.black12,
+    this.progressValueColor = Colors.blue, // আপনার AppColors.eventBlue ব্যবহার করতে পারেন
   });
-}
-
-class AppColors {
-  static const Color primaryText = Color.fromARGB(255, 0, 0, 0);
-  static const Color secondaryText = Color.fromARGB(255, 0, 0, 0);
-  static const Color iconColor = Color.fromARGB(255, 0, 0, 0);
-  static const Color progressTrack = Color.fromARGB(255, 0, 0, 0);
-  static const Color eventBlue = Color.fromARGB(255, 0, 0, 255);
 }

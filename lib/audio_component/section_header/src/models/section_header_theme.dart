@@ -11,6 +11,7 @@ class SectionHeaderTheme {
       fontSize: 18,
       fontWeight: FontWeight.w600,
       color: Color(0xFF000000), // Black color
+      fontFamily: 'poppins',
     ),
   });
 }

@@ -1,3 +1,5 @@
+// file: book_list_item_widget.dart
+
 import 'package:flutter/material.dart';
 import '../models/book_list_item_config.dart';
 import '../models/book_list_item_theme.dart';
@@ -44,7 +46,8 @@ class BookListItemWidget extends StatelessWidget {
             children: [
               GestureDetector(
                 onTap: config.onMorePressed,
-                child: Icon(Icons.more_horiz, color: theme.iconColor),
+                // এখানে পরিবর্তন করা হয়েছে
+                child: Icon(config.moreIcon, color: theme.iconColor),
               ),
               const SizedBox(height: 25),
               SizedBox(

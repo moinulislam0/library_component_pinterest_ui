@@ -1,3 +1,5 @@
+// file: currently_playing_card_widget.dart
+
 import 'package:flutter/material.dart';
 import 'package:library_component_audio1/audio_component/currently_playing_card/src/models/currently_playing_card_config.dart';
 import 'package:library_component_audio1/audio_component/currently_playing_card/src/models/currently_playing_card_theme.dart';
@@ -40,7 +42,8 @@ class CurrentlyPlayingCardWidget extends StatelessWidget {
                         ),
                       ),
                       child: Icon(
-                        config.isPlaying ? Icons.pause : Icons.play_arrow,
+                        // এখানে পরিবর্তন করা হয়েছে
+                        config.isPlaying ? config.pauseIcon : config.playIcon,
                         color: theme.playPauseIconColor,
                         size: theme.playPauseIconSize,
                       ),

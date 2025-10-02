@@ -6,7 +6,7 @@ import 'package:library_component_audio1/audio_component/bottom_nav_bar/bottom_b
 import 'package:library_component_audio1/audio_component/currently_playing_card/currently_playing_card.dart';
 import 'package:library_component_audio1/audio_component/greeting/greeting.dart';
 import 'package:library_component_audio1/audio_component/section_header/section_header.dart';
-import 'package:library_component_audio1/audio_component/shared/app_assets.dart';
+import 'package:library_component_audio1/core/images/images.dart';
 
 class AudiobookHomeScreen extends StatefulWidget {
   const AudiobookHomeScreen({super.key});
@@ -51,7 +51,7 @@ class _AudiobookHomeScreenState extends State<AudiobookHomeScreen> {
           padding: const EdgeInsets.only(left: 25, right: 15),
           child: AppBarWidget(
             config: AppBarConfig(
-              logoAssetPath: AppsImages.appLogo,
+              logoAssetPath: AppImages.logo,
               onNotificationPressed: () {},
             ),
           ),
@@ -81,9 +81,12 @@ class _AudiobookHomeScreenState extends State<AudiobookHomeScreen> {
                   config: CurrentlyPlayingCardConfig(
                     title: 'A Teaspoon of Earth and Sea',
                     author: 'by Dina Nayeri',
-                    imageAssetPath: AppsImages.swm,
+                    imageAssetPath: AppImages.logo,
                     progress: 0.3,
-                    isPlaying: true, // true দিলে pause আইকন দেখাবে
+                    isPlaying: true,
+                    playIcon:
+                        Icons.play_arrow_rounded, // আপনার পছন্দের প্লে আইকন
+                    pauseIcon: Icons.pause_rounded, // আপনার পছন্দের পজ আইকন
                     onPlayPauseTap: () {},
                     onMoreTap: () {},
                   ),
@@ -103,7 +106,43 @@ class _AudiobookHomeScreenState extends State<AudiobookHomeScreen> {
                       title: 'Swimmer Among the Stars: Stories',
                       author: 'Kanishk Tharoor',
                       progress: 0.7,
-                      imageAssetPath: AppsImages.swm,
+                      imageAssetPath: AppImages.logo,
+                      moreIcon: Icons.more_horiz,
+                      onMorePressed: () {},
+                    ),
+                  ),
+                ),
+
+                Padding(
+                  padding: const EdgeInsets.only(left: 13),
+                  child: BookListItemWidget(
+                    config: BookListItemConfig(
+                      moreIcon: Icons.more_horiz,
+                      title: 'Detranitions ,Baby',
+                      author: 'Torway ',
+                      progress: 0.7,
+                      imageAssetPath: AppImages.logo,
+
+                      onMorePressed: () {},
+                    ),
+                  ),
+                ),
+                const Padding(
+                  padding: EdgeInsets.only(left: 20),
+                  child: SectionHeaderWidget(
+                    config: SectionHeaderConfig(title: "Favourites"),
+                  ),
+                ),
+
+                Padding(
+                  padding: const EdgeInsets.only(left: 13),
+                  child: BookListItemWidget(
+                    config: BookListItemConfig(
+                      title: 'Leave The World Behind',
+                      author: 'Torway ',
+                      moreIcon: Icons.more_horiz,
+                      progress: 0.7,
+                      imageAssetPath: AppImages.logo,
                       onMorePressed: () {},
                     ),
                   ),

@@ -24,13 +24,15 @@ class CurrentlyPlayingCardTheme {
     this.playPauseIconSize = 30.0,
     this.titleStyle = const TextStyle(
       fontSize: 18,
-      fontWeight: FontWeight.w700,
+      fontWeight: FontWeight.w600,
       color: AppColors.primaryText,
       fontFamily: 'serif',
     ),
     this.authorStyle = const TextStyle(
       fontSize: 14,
+      fontWeight: FontWeight.w400,
       color: Color.fromARGB(255, 122, 121, 121),
+      fontFamily: 'poppins',
     ),
     this.moreIconColor = AppColors.iconColor,
     this.progressIndicatorBackgroundColor = Colors.transparent,

@@ -8,7 +8,7 @@ class AppBarTheme {
   final BorderRadius logoBorderRadius;
 
   const AppBarTheme({
-    this.logoSize = 40.0,
+    this.logoSize = 48.0,
     this.notificationIconSize = 28.0,
     this.notificationIconColor = Colors.black,
     this.logoBorderRadius = const BorderRadius.all(Radius.circular(30)),
