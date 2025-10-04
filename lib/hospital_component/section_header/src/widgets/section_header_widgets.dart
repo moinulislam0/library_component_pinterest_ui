@@ -17,7 +17,13 @@ class SectionHeaderWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: theme.padding,
-      child: Text(config.title, style: theme.textStyle),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          Text(config.title, style: theme.textStyle),
+         
+        ],
+      ),
     );
   }
 }

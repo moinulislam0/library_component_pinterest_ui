@@ -18,16 +18,16 @@ import 'hospital_component/top_doctor_card/src/widgets/top_doctor_card.dart';
 
 class _HomeScreenData {
   static const List<CategoryCardConfig> categoryCards = [
-    CategoryCardConfig(imagePath: AppsImages.dcUser),
-    CategoryCardConfig(imagePath: AppsImages.firstAid),
-    CategoryCardConfig(imagePath: AppsImages.list),
+    CategoryCardConfig(iconData: Icons.coronavirus_outlined),
+    CategoryCardConfig(iconData: Icons.coronavirus_outlined),
+    CategoryCardConfig(iconData: Icons.coronavirus_outlined),
     CategoryCardConfig(iconData: Icons.coronavirus_outlined),
   ];
 
   static const SliderCardConfig sliderCard = SliderCardConfig(
     title: 'Get the Best\nMedical Services',
     subtitle: 'We provide best quality medical service without further cost.',
-    imagePath: AppsImages.doctor,
+    imagePath: AppImages.doctor,
   );
 
   static const List<TopDoctorCardConfig> doctorCards = [
@@ -65,7 +65,6 @@ class _HomeScreenData {
     ),
   ];
 }
-
 
 class HomeScreenView extends StatefulWidget {
   const HomeScreenView({Key? key}) : super(key: key);
@@ -118,11 +117,13 @@ class _HomeScreenViewState extends State<HomeScreenView> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        automaticallyImplyLeading: false,
         title: const AppBarWidget(
           config: AppBarConfig(
             greeting: 'Hello!',
             userName: 'Martin Shah',
-            profileImagePath: AppsImages.appLogo,
+            profileImagePath: AppImages.appLogo,
           ),
         ),
         backgroundColor: Colors.white,
@@ -152,7 +153,8 @@ class _HomeScreenViewState extends State<HomeScreenView> {
                   ),
                 ),
               ),
-              const SizedBox(height: 25),
+
+              const SizedBox(height: 20),
               SingleChildScrollView(
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.symmetric(horizontal: 24),
@@ -176,11 +178,12 @@ class _HomeScreenViewState extends State<HomeScreenView> {
                   ],
                 ),
               ),
-              const SizedBox(height: 35),
+              SizedBox(height: 20),
               SectionHeaderWidget(
                 config: SectionHeaderConfig(title: 'Upcoming Appointments'),
               ),
-              const SizedBox(height: 20),
+              const SizedBox(height: 35),
+
               SizedBox(
                 height: 120,
                 child: ListView.separated(
