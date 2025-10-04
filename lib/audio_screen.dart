@@ -6,6 +6,7 @@ import 'package:library_component_audio1/audio_component/bottom_nav_bar/bottom_b
 import 'package:library_component_audio1/audio_component/currently_playing_card/currently_playing_card.dart';
 import 'package:library_component_audio1/audio_component/greeting/greeting.dart';
 import 'package:library_component_audio1/audio_component/section_header/section_header.dart';
+import 'package:library_component_audio1/core/colors/Colors.dart';
 import 'package:library_component_audio1/core/images/images.dart';
 
 class AudiobookHomeScreen extends StatefulWidget {
@@ -85,8 +86,8 @@ class _AudiobookHomeScreenState extends State<AudiobookHomeScreen> {
                     progress: 0.3,
                     isPlaying: true,
                     playIcon:
-                        Icons.play_arrow_rounded, // আপনার পছন্দের প্লে আইকন
-                    pauseIcon: Icons.pause_rounded, // আপনার পছন্দের পজ আইকন
+                        Icons.play_arrow_rounded, 
+                    pauseIcon: Icons.pause_rounded, 
                     onPlayPauseTap: () {},
                     onMoreTap: () {},
                   ),

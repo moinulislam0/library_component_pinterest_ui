@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:library_component_audio1/core/colors/Colors.dart';
 
 class GreetingTheme {
   final TextStyle greetingStyle;
@@ -29,11 +30,3 @@ class GreetingTheme {
   });
 }
 
-class AppColors {
-  static const Color primaryText = Color(0xFF000000);
-  static const Color secondaryText = Color(0xFF808080);
-  static const Color iconColor = Color(0xFF666666);
-  static const Color playGrColor = Color(0xFFF5F5F5);
-  static const Color background = Color(0xFFFFFFFF);
-  static const Color eventBlue = Color(0xFF0066FF);
-}

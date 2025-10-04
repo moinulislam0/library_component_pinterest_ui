@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:library_component_audio1/audio_component/greeting/src/models/greeting_theme.dart';
+import 'package:library_component_audio1/core/colors/Colors.dart';
 
 class BottomNavBarTheme {
   final Color backgroundColor;
